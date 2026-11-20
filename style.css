@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    /* Primary Colors */
+    --color-primary: #1E4D78;
+    /* Cobalt Highway */
+    --color-secondary: #E6A12E;
+    /* Sunbaked Marigold */
+    --color-accent: #A83B2B;
+    /* Downtown Brick */
+
+    /* Neutrals */
+    --color-background: #FBF8F1;
+    /* Cream Parchment */
+    --color-text: #1F2429;
+    /* Deep Slate */
+}
+
+* {
+    box-sizing: border-box;
+}
+
+button {
+    cursor: pointer;
+}
+
+body,
+html {
+    padding: 0;
+    margin: 0;
+    background-color: var(--color-background);
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Poppins'
+}
+
+hr {
+    border-style: solid;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100vw;
+
+    .buttons {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        padding: 1rem max(1rem, 3%);
+    }
+
+    .logo {
+        width: 12rem;
+        height: 2rem;
+    }
+
+    .hamburger {
+        background: transparent;
+        border: none;
+        width: fit-content;
+        height: fit-content;
+
+    }
+
+    .hamburger svg {
+        height: 2rem;
+        width: 2rem;
+        color: var(--color-primary);
+    }
+
+    hr {
+        width: 95%;
+        border-color: var(--color-accent);
+        margin: 0;
+    }
+}
+
+main {
+    padding: 1rem max(1rem, 3%);
+
+    h1 {
+        font-style: bold;
+        font-size: 2.25rem;
+        color: var(--color-secondary);
+        opacity: 0.9;
+
+        span {
+            color: var(--color-primary);
+
+        }
+    }
+}
