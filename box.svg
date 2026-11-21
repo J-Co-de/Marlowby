@@ -1,0 +1,71 @@
+<svg width="300" height="270" viewBox="0 0 300 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+<style>
+  .flap-back { animation: open-back 0.85s ease-in-out 1.65s both; }
+  .flap-left { animation: open-left 0.85s ease-in-out 0.55s both; }
+  .flap-right { animation: open-right 0.85s ease-in-out 1.1s both; }
+  .flap-front { animation: open-front 0.85s ease-in-out 0s both; }
+
+  @keyframes open-back {
+    from { transform: matrix(0.9997, -0.0262, 0.0262, 0.9997, -1.5199, -1.2244) rotateX(0deg); }
+    to { transform: matrix(0.9997, -0.0262, 0.0262, 0.9997, -1.5199, -1.2244) rotateX(155deg); }
+  }
+  @keyframes open-left {
+    from { transform: matrix(0.9998, -0.0192, 0.0192, 0.9998, -1.0331, -1.5562) translateZ(0.1px) rotateY(0deg); }
+    to { transform: matrix(0.9998, -0.0192, 0.0192, 0.9998, -1.0331, -1.5562) translateZ(0.1px) rotateY(-157deg); }
+  }
+  @keyframes open-right {
+    from { transform: matrix(0.9998, -0.0175, 0.0175, 0.9998, 50.8964, -2.424) translate(52px, 0px) translateZ(0.2px) rotateY(0deg) translate(-52px, 0px); }
+    to { transform: matrix(0.9998, -0.0175, 0.0175, 0.9998, 50.8964, -2.424) translate(52px, 0px) translateZ(0.2px) rotateY(155deg) translate(-52px, 0px); }
+  }
+  @keyframes open-front {
+    from { transform: matrix(0.9994, 0.0349, -0.0349, 0.9994, 2.7398, 53.6512) translate(0px, 52px) translateZ(0.3px) rotateX(0deg) translate(0px, -52px); }
+    to { transform: matrix(0.9994, 0.0349, -0.0349, 0.9994, 2.7398, 53.6512) translate(0px, 52px) translateZ(0.3px) rotateX(-155deg) translate(0px, -52px); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .flap-back { animation: none; transform: matrix(0.9997, -0.0262, 0.0262, 0.9997, -1.5199, -1.2244) rotateX(155deg) !important; }
+    .flap-left { animation: none; transform: matrix(0.9998, -0.0192, 0.0192, 0.9998, -1.0331, -1.5562) translateZ(0.1px) rotateY(-157deg) !important; }
+    .flap-right { animation: none; transform: matrix(0.9998, -0.0175, 0.0175, 0.9998, 50.8964, -2.424) translate(52px, 0px) translateZ(0.2px) rotateY(155deg) translate(-52px, 0px) !important; }
+    .flap-front { animation: none; transform: matrix(0.9994, 0.0349, -0.0349, 0.9994, 2.7398, 53.6512) translate(0px, 52px) translateZ(0.3px) rotateX(-155deg) translate(0px, -52px) !important; }
+  }
+</style>
+<path d="M151 242C199.601 242 239 237.075 239 231C239 224.925 199.601 220 151 220C102.399 220 63 224.925 63 231C63 237.075 102.399 242 151 242Z" fill="#79502F" fill-opacity="0.12"/>
+<path d="M77 116L150 78L224 113L147 153L77 116Z" fill="#885832" stroke-width="1.5" stroke-linejoin="round" stroke="#A36A37"/>
+<path d="M150 79L223 113L147 152L150 119V79Z" fill="#71472B"/>
+<path d="M78 116L150 79V119L115 135L78 116Z" fill="#9B683C"/>
+<path d="M77 116L147 153V226L79 191C77.6667 190.333 77 189 77 187V116Z" fill="#C88A49" stroke-width="1.5" stroke-linejoin="round" stroke="#B67A3E"/>
+<path d="M147 153L224 113V187C224 189 223 190.667 221 192L147 226V153Z" fill="#B77A3E" stroke-width="1.5" stroke-linejoin="round" stroke="#A96E36"/>
+<path d="M90 185L108 194M90 191L101 197" stroke-width="2.5" stroke-linecap="round" stroke="#1E4D78"/>
+<foreignObject x="0" y="0" width="300" height="270" overflow="visible" data-figma-3d="true">
+<div xmlns="http://www.w3.org/1999/xhtml" style="position:relative;width:300px;height:270px">
+<div style="position:absolute;left:0;top:0;margin:0;width:104px;height:104px;transform-origin:0 0;transform:matrix(1, 0, 0, 1, 150, 78) rotateX(60deg) rotateZ(45deg);transform-style:preserve-3d">
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="104" overflow="visible" style="position:absolute;left:0;top:0;overflow:visible">
+</svg>
+<div class="flap-back" style="position:absolute;left:0;top:0;margin:0;width:103.0203px;height:52px;transform-origin:0 0;transform:matrix(0.9997, -0.0262, 0.0262, 0.9997, -1.5199, -1.2244) rotateX(155deg)">
+<svg xmlns="http://www.w3.org/2000/svg" width="103.02" height="52" overflow="visible" style="position:absolute;left:0;top:0;overflow:visible">
+<rect x="0.375" y="0.375" width="102.27" height="51.25" rx="0.625" fill="#E4B475"/>
+<rect x="0.375" y="0.375" width="102.27" height="51.25" rx="0.625" stroke="#C88A49" stroke-width="0.75"/>
+</svg>
+</div>
+<div class="flap-left" style="position:absolute;left:0;top:0;margin:0;width:52px;height:107.3044px;transform-origin:0 0;transform:matrix(0.9998, -0.0192, 0.0192, 0.9998, -1.0331, -1.5562) translateZ(0.1px) rotateY(-157deg)">
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="107.304" overflow="visible" style="position:absolute;left:0;top:0;overflow:visible">
+<rect x="0.375" y="0.375" width="51.25" height="106.554" rx="0.625" fill="#F0CC94"/>
+<rect x="0.375" y="0.375" width="51.25" height="106.554" rx="0.625" stroke="#C88A49" stroke-width="0.75"/>
+</svg>
+</div>
+<div class="flap-right" style="position:absolute;left:0;top:0;margin:0;width:52px;height:112.0602px;transform-origin:0 0;transform:matrix(0.9998, -0.0175, 0.0175, 0.9998, 50.8964, -2.424) translate(52px, 0px) translateZ(0.2px) rotateY(155deg) translate(-52px, 0px)">
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="112.06" overflow="visible" style="position:absolute;left:0;top:0;overflow:visible">
+<rect x="0.375" y="0.375" width="51.25" height="109.31" rx="0.625" fill="#E8BD83"/>
+<rect x="0.375" y="0.375" width="51.25" height="109.31" rx="0.625" stroke="#C88A49" stroke-width="0.75"/>
+</svg>
+</div>
+<div class="flap-front" style="position:absolute;left:0;top:0;margin:0;width:104px;height:52px;transform-origin:0 0;transform:matrix(0.9994, 0.0349, -0.0349, 0.9994, 2.7398, 53.6512) translate(0px, 52px) translateZ(0.3px) rotateX(-155deg) translate(0px, -52px)">
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="52" overflow="visible" style="position:absolute;left:0;top:0;overflow:visible">
+<rect x="0.375" y="0.375" width="103.25" height="51.25" rx="0.625" fill="#F0CC94"/>
+<rect x="0.375" y="0.375" width="103.25" height="51.25" rx="0.625" stroke="#C88A49" stroke-width="0.75"/>
+</svg>
+</div>
+</div>
+</div>
+</foreignObject>
+</svg>

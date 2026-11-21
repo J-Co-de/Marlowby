@@ -83,15 +83,32 @@ header {
 main {
     padding: 1rem max(1rem, 3%);
 
+    .hero {
+        text-align: center;
+    }
+
     h1 {
         font-style: bold;
         font-size: 2.25rem;
         color: var(--color-secondary);
         opacity: 0.9;
+        margin-bottom: 0;
 
         span {
             color: var(--color-primary);
 
         }
+    }
+
+    .hero-box {
+        margin: 0 auto;
+        max-width: 100%;
+    }
+
+    .hero-box svg {
+        display: block;
+        width: min(300px, 100%);
+        height: auto;
+        margin: 0 auto;
     }
 }
