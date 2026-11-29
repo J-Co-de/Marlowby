@@ -1,513 +1,585 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Baseplate</title>
-    <link href="style.css" rel="stylesheet" />
-  </head>
-  <body>
-    <header>
-      <div class="buttons">
-        <img
-          src="logo.png"
-          width="4rem"
-          height="1rem"
-          class="logo"
-          alt="Marlowby Logo"
-        />
-        <button class="hamburger">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M4 5h16" />
-            <path d="M4 12h16" />
-            <path d="M4 19h16" />
-          </svg>
-        </button>
-      </div>
-      <hr />
-    </header>
-    <main>
-      <section class="hero">
-        <h1>
-          <span>Explore</span> Your <span>City,</span><br />
-          One <span>Box</span> at a <span>Time</span>
-        </h1>
-        <figure class="hero-box">
-          <svg
-            width="300"
-            height="270"
-            viewBox="0 0 300 270"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-            role="img"
-            aria-label="A cardboard box opening"
-          >
-            <style>
-              .flap-back {
-                animation: open-back 0.85s ease-in-out 1.65s both;
-              }
-              .flap-left {
-                animation: open-left 0.85s ease-in-out 0.55s both;
-              }
-              .flap-right {
-                animation: open-right 0.85s ease-in-out 1.1s both;
-              }
-              .flap-front {
-                animation: open-front 0.85s ease-in-out 0s both;
-              }
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Baseplate</title>
+        <link href="src/assets/style.css" rel="stylesheet" />
+    </head>
+    <body>
+        <header>
+            <nav class="buttons">
+                <img src="logo.webp" width="400" class="logo" alt="Marlowby Logo" />
+                <button class="hamburger">
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                    >
+                        <path d="M4 5h16" />
+                        <path d="M4 12h16" />
+                        <path d="M4 19h16" />
+                    </svg>
+                </button>
+            </nav>
+        </header>
+        <main>
+            <section class="hero">
+                <h1><span>Explore</span> the States, One <span>Box</span> at a Time</h1>
 
-              @keyframes open-back {
-                from {
-                  transform: matrix(
-                      0.9997,
-                      -0.0262,
-                      0.0262,
-                      0.9997,
-                      -1.5199,
-                      -1.2244
-                    )
-                    rotateX(0deg);
-                }
-                to {
-                  transform: matrix(
-                      0.9997,
-                      -0.0262,
-                      0.0262,
-                      0.9997,
-                      -1.5199,
-                      -1.2244
-                    )
-                    rotateX(155deg);
-                }
-              }
-              @keyframes open-left {
-                from {
-                  transform: matrix(
-                      0.9998,
-                      -0.0192,
-                      0.0192,
-                      0.9998,
-                      -1.0331,
-                      -1.5562
-                    )
-                    translateZ(0.1px) rotateY(0deg);
-                }
-                to {
-                  transform: matrix(
-                      0.9998,
-                      -0.0192,
-                      0.0192,
-                      0.9998,
-                      -1.0331,
-                      -1.5562
-                    )
-                    translateZ(0.1px) rotateY(-157deg);
-                }
-              }
-              @keyframes open-right {
-                from {
-                  transform: matrix(
-                      0.9998,
-                      -0.0175,
-                      0.0175,
-                      0.9998,
-                      50.8964,
-                      -2.424
-                    )
-                    translate(52px, 0px) translateZ(0.2px) rotateY(0deg)
-                    translate(-52px, 0px);
-                }
-                to {
-                  transform: matrix(
-                      0.9998,
-                      -0.0175,
-                      0.0175,
-                      0.9998,
-                      50.8964,
-                      -2.424
-                    )
-                    translate(52px, 0px) translateZ(0.2px) rotateY(155deg)
-                    translate(-52px, 0px);
-                }
-              }
-              @keyframes open-front {
-                from {
-                  transform: matrix(
-                      0.9994,
-                      0.0349,
-                      -0.0349,
-                      0.9994,
-                      2.7398,
-                      53.6512
-                    )
-                    translate(0px, 52px) translateZ(0.3px) rotateX(0deg)
-                    translate(0px, -52px);
-                }
-                to {
-                  transform: matrix(
-                      0.9994,
-                      0.0349,
-                      -0.0349,
-                      0.9994,
-                      2.7398,
-                      53.6512
-                    )
-                    translate(0px, 52px) translateZ(0.3px) rotateX(-155deg)
-                    translate(0px, -52px);
-                }
-              }
+                <div class="hero-art">
+                    <svg
+                        viewBox="55 65 200 100"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="delivery-van not-mobile"
+                    >
+                        <!-- Shadow -->
+                        <ellipse cx="160" cy="145" rx="95" ry="12" fill="#D8CCB5" />
 
-              @media (prefers-reduced-motion: reduce) {
-                .flap-back {
-                  animation: none;
-                  transform: matrix(
-                      0.9997,
-                      -0.0262,
-                      0.0262,
-                      0.9997,
-                      -1.5199,
-                      -1.2244
-                    )
-                    rotateX(155deg) !important;
-                }
-                .flap-left {
-                  animation: none;
-                  transform: matrix(
-                      0.9998,
-                      -0.0192,
-                      0.0192,
-                      0.9998,
-                      -1.0331,
-                      -1.5562
-                    )
-                    translateZ(0.1px) rotateY(-157deg) !important;
-                }
-                .flap-right {
-                  animation: none;
-                  transform: matrix(
-                      0.9998,
-                      -0.0175,
-                      0.0175,
-                      0.9998,
-                      50.8964,
-                      -2.424
-                    )
-                    translate(52px, 0px) translateZ(0.2px) rotateY(155deg)
-                    translate(-52px, 0px) !important;
-                }
-                .flap-front {
-                  animation: none;
-                  transform: matrix(
-                      0.9994,
-                      0.0349,
-                      -0.0349,
-                      0.9994,
-                      2.7398,
-                      53.6512
-                    )
-                    translate(0px, 52px) translateZ(0.3px) rotateX(-155deg)
-                    translate(0px, -52px) !important;
-                }
-              }
-            </style>
-            <path
-              d="M151 242C199.601 242 239 237.075 239 231C239 224.925 199.601 220 151 220C102.399 220 63 224.925 63 231C63 237.075 102.399 242 151 242Z"
-              fill="#79502F"
-              fill-opacity="0.12"
-            />
-            <path
-              d="M77 116L150 78L224 113L147 153L77 116Z"
-              fill="#885832"
-              stroke-width="1.5"
-              stroke-linejoin="round"
-              stroke="#A36A37"
-            />
-            <path d="M150 79L223 113L147 152L150 119V79Z" fill="#71472B" />
-            <path d="M78 116L150 79V119L115 135L78 116Z" fill="#9B683C" />
-            <path
-              d="M77 116L147 153V226L79 191C77.6667 190.333 77 189 77 187V116Z"
-              fill="#C88A49"
-              stroke-width="1.5"
-              stroke-linejoin="round"
-              stroke="#B67A3E"
-            />
-            <path
-              d="M147 153L224 113V187C224 189 223 190.667 221 192L147 226V153Z"
-              fill="#B77A3E"
-              stroke-width="1.5"
-              stroke-linejoin="round"
-              stroke="#A96E36"
-            />
-            <path
-              d="M90 185L108 194M90 191L101 197"
-              stroke-width="2.5"
-              stroke-linecap="round"
-              stroke="#1E4D78"
-            />
-            <foreignObject
-              x="0"
-              y="0"
-              width="300"
-              height="270"
-              overflow="visible"
-              data-figma-3d="true"
-            >
-              <div
-                xmlns="http://www.w3.org/1999/xhtml"
-                style="position: relative; width: 300px; height: 270px"
-              >
-                <div
-                  style="
-                    position: absolute;
-                    left: 0;
-                    top: 0;
-                    margin: 0;
-                    width: 104px;
-                    height: 104px;
-                    transform-origin: 0 0;
-                    transform: matrix(1, 0, 0, 1, 150, 78) rotateX(60deg)
-                      rotateZ(45deg);
-                    transform-style: preserve-3d;
-                  "
-                >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="104"
-                    height="104"
-                    overflow="visible"
-                    style="
-                      position: absolute;
-                      left: 0;
-                      top: 0;
-                      overflow: visible;
-                    "
-                  ></svg>
-                  <div
-                    class="flap-back"
-                    style="
-                      position: absolute;
-                      left: 0;
-                      top: 0;
-                      margin: 0;
-                      width: 103.0203px;
-                      height: 52px;
-                      transform-origin: 0 0;
-                      transform: matrix(
-                          0.9997,
-                          -0.0262,
-                          0.0262,
-                          0.9997,
-                          -1.5199,
-                          -1.2244
-                        )
-                        rotateX(155deg);
-                    "
-                  >
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="103.02"
-                      height="52"
-                      overflow="visible"
-                      style="
-                        position: absolute;
-                        left: 0;
-                        top: 0;
-                        overflow: visible;
-                      "
-                    >
-                      <rect
-                        x="0.375"
-                        y="0.375"
-                        width="102.27"
-                        height="51.25"
-                        rx="0.625"
-                        fill="#E4B475"
-                      />
-                      <rect
-                        x="0.375"
-                        y="0.375"
-                        width="102.27"
-                        height="51.25"
-                        rx="0.625"
-                        stroke="#C88A49"
-                        stroke-width="0.75"
-                      />
+                        <!-- Van body -->
+                        <path
+                            d="M55 70H170C185 70 200 80 208 95L230 95C240 95 248 103 248 113V125C248 133 241 140 233 140H75C63 140 55 132 55 120V70Z"
+                            fill="#C78B46"
+                        />
+
+                        <!-- Roof highlight -->
+                        <path d="M55 70H170C185 70 200 80 208 95H55V70Z" fill="#D9A25B" />
+
+                        <!-- Cargo section -->
+                        <rect x="62" y="78" width="95" height="50" fill="#D49A55" />
+
+                        <!-- Cab -->
+                        <path d="M165 78H198C208 78 217 87 220 95H165V78Z" fill="#D49A55" />
+
+                        <!-- Window -->
+                        <path d="M175 83H196C201 83 206 87 209 92H175V83Z" fill="#EFE3C8" />
+
+                        <!-- Wheel wells -->
+                        <circle cx="105" cy="140" r="18" fill="#4A3827" />
+                        <circle cx="210" cy="140" r="18" fill="#4A3827" />
+
+                        <!-- Wheel centers -->
+                        <circle cx="105" cy="140" r="8" fill="#9E7A56" />
+                        <circle cx="210" cy="140" r="8" fill="#9E7A56" />
+
+                        <!-- Delivery accents -->
+                        <rect x="72" y="108" width="18" height="3" rx="1.5" fill="#0D4A92" />
+                        <rect x="78" y="115" width="18" height="3" rx="1.5" fill="#0D4A92" />
                     </svg>
-                  </div>
-                  <div
-                    class="flap-left"
-                    style="
-                      position: absolute;
-                      left: 0;
-                      top: 0;
-                      margin: 0;
-                      width: 52px;
-                      height: 107.3044px;
-                      transform-origin: 0 0;
-                      transform: matrix(
-                          0.9998,
-                          -0.0192,
-                          0.0192,
-                          0.9998,
-                          -1.0331,
-                          -1.5562
-                        )
-                        translateZ(0.1px) rotateY(-157deg);
-                    "
-                  >
                     <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="52"
-                      height="107.304"
-                      overflow="visible"
-                      style="
-                        position: absolute;
-                        left: 0;
-                        top: 0;
-                        overflow: visible;
-                      "
+                        viewBox="40 30 220 210"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                        role="img"
+                        aria-label="A cardboard box opening"
+                        class="box"
                     >
-                      <rect
-                        x="0.375"
-                        y="0.375"
-                        width="51.25"
-                        height="106.554"
-                        rx="0.625"
-                        fill="#F0CC94"
-                      />
-                      <rect
-                        x="0.375"
-                        y="0.375"
-                        width="51.25"
-                        height="106.554"
-                        rx="0.625"
-                        stroke="#C88A49"
-                        stroke-width="0.75"
-                      />
+                        <path
+                            d="M151 242C199.601 242 239 237.075 239 231C239 224.925 199.601 220 151 220C102.399 220 63 224.925 63 231C63 237.075 102.399 242 151 242Z"
+                            fill="#79502F"
+                            fill-opacity="0.12"
+                        />
+                        <path
+                            d="M77 116L150 78L224 113L147 153L77 116Z"
+                            fill="#885832"
+                            stroke-width="1.5"
+                            stroke-linejoin="round"
+                            stroke="#A36A37"
+                        />
+                        <path d="M150 79L223 113L147 152L150 119V79Z" fill="#71472B" />
+                        <path d="M78 116L150 79V119L115 135L78 116Z" fill="#9B683C" />
+                        <path
+                            d="M77 116L147 153V226L79 191C77.6667 190.333 77 189 77 187V116Z"
+                            fill="#C88A49"
+                            stroke-width="1.5"
+                            stroke-linejoin="round"
+                            stroke="#B67A3E"
+                        />
+                        <path
+                            d="M147 153L224 113V187C224 189 223 190.667 221 192L147 226V153Z"
+                            fill="#B77A3E"
+                            stroke-width="1.5"
+                            stroke-linejoin="round"
+                            stroke="#A96E36"
+                        />
+                        <path
+                            d="M90 185L108 194M90 191L101 197"
+                            stroke-width="2.5"
+                            stroke-linecap="round"
+                            stroke="#1E4D78"
+                        />
+                        <foreignObject x="0" y="0" overflow="visible" data-figma-3d="true">
+                            <div xmlns="http://www.w3.org/1999/xhtml" style="position: relative">
+                                <div
+                                    style="
+                                        position: absolute;
+                                        left: 0;
+                                        top: 0;
+                                        margin: 0;
+                                        width: 104px;
+                                        height: 104px;
+                                        transform-origin: 0 0;
+                                        transform: matrix(1, 0, 0, 1, 150, 78) rotateX(60deg)
+                                            rotateZ(45deg);
+                                        transform-style: preserve-3d;
+                                    "
+                                >
+                                    <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        width="104"
+                                        height="104"
+                                        overflow="visible"
+                                        style="
+                                            position: absolute;
+                                            left: 0;
+                                            top: 0;
+                                            overflow: visible;
+                                        "
+                                    ></svg>
+                                    <div
+                                        class="flap-back"
+                                        style="
+                                            position: absolute;
+                                            left: 0;
+                                            top: 0;
+                                            margin: 0;
+                                            width: 103.0203px;
+                                            height: 52px;
+                                            transform-origin: 0 0;
+                                            transform: matrix(
+                                                    0.9997,
+                                                    -0.0262,
+                                                    0.0262,
+                                                    0.9997,
+                                                    -1.5199,
+                                                    -1.2244
+                                                )
+                                                rotateX(155deg);
+                                        "
+                                    >
+                                        <svg
+                                            xmlns="http://www.w3.org/2000/svg"
+                                            width="103.02"
+                                            height="52"
+                                            overflow="visible"
+                                            style="
+                                                position: absolute;
+                                                left: 0;
+                                                top: 0;
+                                                overflow: visible;
+                                            "
+                                        >
+                                            <rect
+                                                x="0.375"
+                                                y="0.375"
+                                                width="102.27"
+                                                height="51.25"
+                                                rx="0.625"
+                                                fill="#E4B475"
+                                            />
+                                            <rect
+                                                x="0.375"
+                                                y="0.375"
+                                                width="102.27"
+                                                height="51.25"
+                                                rx="0.625"
+                                                stroke="#C88A49"
+                                                stroke-width="0.75"
+                                            />
+                                        </svg>
+                                    </div>
+                                    <div
+                                        class="flap-left"
+                                        style="
+                                            position: absolute;
+                                            left: 0;
+                                            top: 0;
+                                            margin: 0;
+                                            width: 52px;
+                                            height: 107.3044px;
+                                            transform-origin: 0 0;
+                                            transform: matrix(
+                                                    0.9998,
+                                                    -0.0192,
+                                                    0.0192,
+                                                    0.9998,
+                                                    -1.0331,
+                                                    -1.5562
+                                                )
+                                                translateZ(0.1px) rotateY(-157deg);
+                                        "
+                                    >
+                                        <svg
+                                            xmlns="http://www.w3.org/2000/svg"
+                                            width="52"
+                                            height="107.304"
+                                            overflow="visible"
+                                            style="
+                                                position: absolute;
+                                                left: 0;
+                                                top: 0;
+                                                overflow: visible;
+                                            "
+                                        >
+                                            <rect
+                                                x="0.375"
+                                                y="0.375"
+                                                width="51.25"
+                                                height="106.554"
+                                                rx="0.625"
+                                                fill="#F0CC94"
+                                            />
+                                            <rect
+                                                x="0.375"
+                                                y="0.375"
+                                                width="51.25"
+                                                height="106.554"
+                                                rx="0.625"
+                                                stroke="#C88A49"
+                                                stroke-width="0.75"
+                                            />
+                                        </svg>
+                                    </div>
+                                    <div
+                                        class="flap-right"
+                                        style="
+                                            position: absolute;
+                                            left: 0;
+                                            top: 0;
+                                            margin: 0;
+                                            width: 52px;
+                                            height: 112.0602px;
+                                            transform-origin: 0 0;
+                                            transform: matrix(
+                                                    0.9998,
+                                                    -0.0175,
+                                                    0.0175,
+                                                    0.9998,
+                                                    50.8964,
+                                                    -2.424
+                                                )
+                                                translate(52px, 0px) translateZ(0.2px)
+                                                rotateY(155deg) translate(-52px, 0px);
+                                        "
+                                    >
+                                        <svg
+                                            xmlns="http://www.w3.org/2000/svg"
+                                            width="52"
+                                            height="112.06"
+                                            overflow="visible"
+                                            style="
+                                                position: absolute;
+                                                left: 0;
+                                                top: 0;
+                                                overflow: visible;
+                                            "
+                                        >
+                                            <rect
+                                                x="0.375"
+                                                y="0.375"
+                                                width="51.25"
+                                                height="109.31"
+                                                rx="0.625"
+                                                fill="#E8BD83"
+                                            />
+                                            <rect
+                                                x="0.375"
+                                                y="0.375"
+                                                width="51.25"
+                                                height="109.31"
+                                                rx="0.625"
+                                                stroke="#C88A49"
+                                                stroke-width="0.75"
+                                            />
+                                        </svg>
+                                    </div>
+                                    <div
+                                        class="flap-front"
+                                        style="
+                                            position: absolute;
+                                            left: 0;
+                                            top: 0;
+                                            margin: 0;
+                                            width: 104px;
+                                            height: 52px;
+                                            transform-origin: 0 0;
+                                            transform: matrix(
+                                                    0.9994,
+                                                    0.0349,
+                                                    -0.0349,
+                                                    0.9994,
+                                                    2.7398,
+                                                    53.6512
+                                                )
+                                                translate(0px, 52px) translateZ(0.3px)
+                                                rotateX(-155deg) translate(0px, -52px);
+                                        "
+                                    >
+                                        <svg
+                                            xmlns="http://www.w3.org/2000/svg"
+                                            width="104"
+                                            height="52"
+                                            overflow="visible"
+                                            style="
+                                                position: absolute;
+                                                left: 0;
+                                                top: 0;
+                                                overflow: visible;
+                                            "
+                                        >
+                                            <rect
+                                                x="0.375"
+                                                y="0.375"
+                                                width="103.25"
+                                                height="51.25"
+                                                rx="0.625"
+                                                fill="#F0CC94"
+                                            />
+                                            <rect
+                                                x="0.375"
+                                                y="0.375"
+                                                width="103.25"
+                                                height="51.25"
+                                                rx="0.625"
+                                                stroke="#C88A49"
+                                                stroke-width="0.75"
+                                            />
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </foreignObject>
                     </svg>
-                  </div>
-                  <div
-                    class="flap-right"
-                    style="
-                      position: absolute;
-                      left: 0;
-                      top: 0;
-                      margin: 0;
-                      width: 52px;
-                      height: 112.0602px;
-                      transform-origin: 0 0;
-                      transform: matrix(
-                          0.9998,
-                          -0.0175,
-                          0.0175,
-                          0.9998,
-                          50.8964,
-                          -2.424
-                        )
-                        translate(52px, 0px) translateZ(0.2px) rotateY(155deg)
-                        translate(-52px, 0px);
-                    "
-                  >
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="52"
-                      height="112.06"
-                      overflow="visible"
-                      style="
-                        position: absolute;
-                        left: 0;
-                        top: 0;
-                        overflow: visible;
-                      "
-                    >
-                      <rect
-                        x="0.375"
-                        y="0.375"
-                        width="51.25"
-                        height="109.31"
-                        rx="0.625"
-                        fill="#E8BD83"
-                      />
-                      <rect
-                        x="0.375"
-                        y="0.375"
-                        width="51.25"
-                        height="109.31"
-                        rx="0.625"
-                        stroke="#C88A49"
-                        stroke-width="0.75"
-                      />
-                    </svg>
-                  </div>
-                  <div
-                    class="flap-front"
-                    style="
-                      position: absolute;
-                      left: 0;
-                      top: 0;
-                      margin: 0;
-                      width: 104px;
-                      height: 52px;
-                      transform-origin: 0 0;
-                      transform: matrix(
-                          0.9994,
-                          0.0349,
-                          -0.0349,
-                          0.9994,
-                          2.7398,
-                          53.6512
-                        )
-                        translate(0px, 52px) translateZ(0.3px) rotateX(-155deg)
-                        translate(0px, -52px);
-                    "
-                  >
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="104"
-                      height="52"
-                      overflow="visible"
-                      style="
-                        position: absolute;
-                        left: 0;
-                        top: 0;
-                        overflow: visible;
-                      "
-                    >
-                      <rect
-                        x="0.375"
-                        y="0.375"
-                        width="103.25"
-                        height="51.25"
-                        rx="0.625"
-                        fill="#F0CC94"
-                      />
-                      <rect
-                        x="0.375"
-                        y="0.375"
-                        width="103.25"
-                        height="51.25"
-                        rx="0.625"
-                        stroke="#C88A49"
-                        stroke-width="0.75"
-                      />
-                    </svg>
-                  </div>
                 </div>
-              </div>
-            </foreignObject>
-          </svg>
-        </figure>
-      </section>
-    </main>
-  </body>
+                <div class="text">
+                    <h2 class="not-mobile">
+                        Discover the People, Places, and Stories Behind Every State
+                    </h2>
+                    <p>
+                        Curated boxes filled with regional products and local history, bringing a
+                        new corner of America to your doorstep.
+                        <span class="wide-screen-copy">
+                            Each delivery also introduces the local makers, traditions, and flavors
+                            that make each featured city unique.
+                        </span>
+                    </p>
+                </div>
+                <div class="buttons">
+                    <a class="subscribe" href="">Begin Your Journey</a>
+                    <a class="contact" href="">Contact Us!</a>
+                </div>
+            </section>
+            <hr />
+            <section class="value-proposition">
+                <h2>Why Marlowby</h2>
+
+                <ul class="cards">
+                    <li class="hover">
+                        <h3>Discover New Cities</h3>
+                        <p>
+                            Lorem ipsum dolor sit amet,
+                            <span class="emphasis">consectetur adipiscing elit</span>.
+                        </p>
+                    </li>
+                    <li class="hover">
+                        <h3>Discover New Cities</h3>
+                        <p>
+                            Sed ut perspiciatis unde omnis iste
+                            <span class="emphasis">natus error sit voluptatem accusantium</span>
+                            doloremque laudantium.
+                        </p>
+                    </li>
+                    <li class="hover">
+                        <h3>Discover New Cities</h3>
+                        <p>
+                            Ut <span class="emphasis">enim ad minim</span> veniam, quis nostrud
+                            exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                        </p>
+                    </li>
+                </ul>
+            </section>
+            <hr />
+            <section class="featured-cities">
+                <h2>Featured Cities</h2>
+                <ul>
+                    <li>
+                        <div class="top">
+                            <div class="left">
+                                <div class="bullet-point"></div>
+                                <h3>Houston, TX</h3>
+                            </div>
+                            <button class="city-dropdown">
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="chevron-up"
+                                    hidden
+                                >
+                                    <path d="m18 15-6-6-6 6" />
+                                </svg>
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="chevron-down"
+                                >
+                                    <path d="m6 9 6 6 6-6" />
+                                </svg>
+                            </button>
+                        </div>
+                        <p class="city-description" hidden>
+                            Houston offers opportunity, innovation, and a strong job market.
+                        </p>
+                    </li>
+                    <li>
+                        <div class="top">
+                            <div class="left">
+                                <div class="bullet-point"></div>
+                                <h3>Phoenix, AZ</h3>
+                            </div>
+                            <button class="city-dropdown">
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="chevron-up"
+                                    hidden
+                                >
+                                    <path d="m18 15-6-6-6 6" />
+                                </svg>
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="chevron-down"
+                                >
+                                    <path d="m6 9 6 6 6-6" />
+                                </svg>
+                            </button>
+                        </div>
+                        <p class="city-description" hidden>
+                            Phoenix is known for sunshine, growth, and modern desert living.
+                        </p>
+                    </li>
+                    <li>
+                        <div class="top">
+                            <div class="left">
+                                <div class="bullet-point"></div>
+                                <h3>Los Angeles, CA</h3>
+                            </div>
+                            <button class="city-dropdown">
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="chevron-up"
+                                    hidden
+                                >
+                                    <path d="m18 15-6-6-6 6" />
+                                </svg>
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="chevron-down"
+                                >
+                                    <path d="m6 9 6 6 6-6" />
+                                </svg>
+                            </button>
+                        </div>
+                        <p class="city-description" hidden>
+                            Los Angeles blends creativity, culture, and entertainment.
+                        </p>
+                    </li>
+                    <li>
+                        <div class="top">
+                            <div class="left">
+                                <div class="bullet-point"></div>
+                                <h3>Salt Lake City, UT</h3>
+                            </div>
+                            <button class="city-dropdown">
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="chevron-up"
+                                    hidden
+                                >
+                                    <path d="m18 15-6-6-6 6" />
+                                </svg>
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="chevron-down"
+                                >
+                                    <path d="m6 9 6 6 6-6" />
+                                </svg>
+                            </button>
+                        </div>
+                        <p class="city-description" hidden>
+                            Salt Lake City combines mountain views with a thriving tech scene.
+                        </p>
+                    </li>
+                </ul>
+            </section>
+        </main>
+        <script src="script.js"></script>
+    </body>
 </html>
