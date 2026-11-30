@@ -152,6 +152,18 @@ main section {
     padding: 1rem 0;
 }
 
+section .content {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+}
+
+main section .section-svg {
+    width: 20rem;
+    height: 20rem;
+}
+
 main .hero {
     max-width: 100%;
     text-align: center;
@@ -311,6 +323,8 @@ main .hero .buttons .contact {
     color: var(--color-secondary);
 }
 
+
+
 main .value-proposition .cards {
     display: flex;
     flex-direction: column;
@@ -337,13 +351,16 @@ main .value-proposition .cards li .emphasis {
     color: var(--color-accent);
 }
 
+
 main .featured-cities ul {
     display: flex;
     flex-direction: column;
     gap: 1rem;
+    width: 100%;
 }
 
 main .featured-cities ul li {
+    position: relative;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -376,27 +393,79 @@ main .featured-cities ul li .bullet-point {
     background: var(--color-text);
 }
 
-main .featured-cities ul li .top button {
+main .featured-cities ul li .city-info-icon {
     width: 2rem;
     height: 2rem;
 }
 
-main .featured-cities ul li .top svg {
+[popover] {
+    position: fixed;
+    top: 0rem;
+    left: 0rem;
+    background-color: var(--color-muted);
+    background-image: url("./mountain-lines.svg");
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 2px ridge var(--color-secondary);
     width: 100%;
     height: 100%;
-    color: var(--color-text);
+    box-shadow:
+        0 0.5rem 2rem rgb(0 0 0 / 0.15);
+    transform: translateY(-10px);
+    transition:
+        opacity 200ms ease,
+        transform 200ms ease;
+    overflow-x: hidden;
+
 }
 
-main .featured-cities ul li p {
-    width: 90%;
+
+[popover] h2 {
+    padding-right: 2.5rem;
+}
+
+[popover] p {
+    max-width: 60%;
+    margin-top: 1rem;
+    color: var(--color-text);
+    font-size: 1.25rem;
+}
+
+
+[popover] img {
+    height: 40%;
+    aspect-ratio: 2/1;
+    position: sticky;
+    top: 0;
+    left: 0;
+    transition: 0.3s;
+}
+
+[popover] img:hover {
+    transform: scale(1.05);
+}
+
+[popover] .popover-close {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    width: 2.5rem;
+    height: 2.5rem;
     padding: 0.5rem;
-    border: 0.75px solid var(--color-secondary);
-    border-radius: 20px;
-    background: var(--color-background);
-    text-wrap: pretty;
-    color: var(--color-text);
+    border-radius: 100%;
+    background: var(--color-muted);
+    border: 1px solid var(--color-secondary);
+    opacity: 0.8;
 }
 
-[hidden] {
-    display: none !important;
+[popover] .popover-close img {
+    width: 100%;
+    height: 100%;
+}
+
+
+[popover]:popover-open {
+    opacity: 1;
+    transform: translateY(0);
 }

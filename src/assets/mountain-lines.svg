@@ -1,0 +1,61 @@
+<svg viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Back Range -->
+  <path
+    d="
+    M0 300
+    L140 220
+    L260 260
+    L430 120
+    L580 240
+    L760 100
+    L920 220
+    L1080 170
+    L1200 240"
+    stroke="#000"
+    stroke-opacity=".02"
+    stroke-width="6"
+    fill="none"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Main Range -->
+  <path
+    d="
+    M0 330
+    L120 280
+    L260 320
+    L420 80
+    L520 210
+    L640 180
+    L780 60
+    L920 250
+    L1040 180
+    L1200 290"
+    stroke="#000"
+    stroke-opacity=".02"
+    stroke-width="8"
+    fill="none"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Foreground Range -->
+  <path
+    d="
+    M0 360
+    L200 260
+    L340 340
+    L560 140
+    L690 280
+    L860 170
+    L1000 240
+    L1200 200"
+    stroke="#000"
+    stroke-opacity=".02"
+    stroke-width="10"
+    fill="none"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

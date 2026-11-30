@@ -73,7 +73,11 @@
                         <rect x="72" y="108" width="18" height="3" rx="1.5" fill="#0D4A92" />
                         <rect x="78" y="115" width="18" height="3" rx="1.5" fill="#0D4A92" />
                     </svg>
-                    <canvas class="box-canvas" role="img" aria-label="A cardboard box opening"></canvas>
+                    <canvas
+                        class="box-canvas"
+                        role="img"
+                        aria-label="A cardboard box opening"
+                    ></canvas>
                 </div>
                 <div class="text">
                     <h2 class="not-mobile">
@@ -92,208 +96,209 @@
             <hr />
             <section class="value-proposition">
                 <h2>Why Marlowby</h2>
-
-                <ul class="cards">
-                    <li class="hover">
-                        <h3>Discover New Cities</h3>
-                        <p>
-                            Lorem ipsum dolor sit amet,
-                            <span class="emphasis">consectetur adipiscing elit</span>.
-                        </p>
-                    </li>
-                    <li class="hover">
-                        <h3>Discover New Cities</h3>
-                        <p>
-                            Sed ut perspiciatis unde omnis iste
-                            <span class="emphasis">natus error sit voluptatem accusantium</span>
-                            doloremque laudantium.
-                        </p>
-                    </li>
-                    <li class="hover">
-                        <h3>Discover New Cities</h3>
-                        <p>
-                            Ut <span class="emphasis">enim ad minim</span> veniam, quis nostrud
-                            exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                        </p>
-                    </li>
-                </ul>
+                <div class="content">
+                    <img
+                        src="./src/assets/box_stack.svg"
+                        xmlns="http://www.w3.org/2000/svg"
+                        xml:space="preserve"
+                        class="section-svg not-mobile"
+                    />
+                    <ul class="cards">
+                        <li class="hover">
+                            <h3>Discover New Cities</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet,
+                                <span class="emphasis">consectetur adipiscing elit</span>.
+                            </p>
+                        </li>
+                        <li class="hover">
+                            <h3>Discover New Cities</h3>
+                            <p>
+                                Sed ut perspiciatis unde omnis iste
+                                <span class="emphasis">natus error sit voluptatem accusantium</span>
+                                doloremque laudantium.
+                            </p>
+                        </li>
+                        <li class="hover">
+                            <h3>Discover New Cities</h3>
+                            <p>
+                                Ut <span class="emphasis">enim ad minim</span> veniam, quis nostrud
+                                exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                                consequat.
+                            </p>
+                        </li>
+                    </ul>
+                </div>
             </section>
             <hr />
             <section class="featured-cities">
                 <h2>Featured Cities</h2>
-                <ul>
-                    <li>
-                        <div class="top">
-                            <div class="left">
-                                <div class="bullet-point"></div>
-                                <h3>Houston, TX</h3>
+                <div class="content">
+                    <ul>
+                        <li>
+                            <div class="top">
+                                <div class="left">
+                                    <div class="bullet-point"></div>
+                                    <h3>Houston, TX</h3>
+                                </div>
+                                <button
+                                    class="more-information"
+                                    type="button"
+                                    aria-label="More information about Houston, TX"
+                                    popovertarget="houston-popover"
+                                >
+                                    <img
+                                        src="./src/assets/info.svg"
+                                        class="city-info-icon"
+                                        alt=""
+                                    />
+                                </button>
+                                <div id="houston-popover" popover>
+                                    <h2>Houston, TX</h2>
+                                    <p>
+                                        Located in <strong>southeastern Texas</strong> near
+                                        Galveston Bay and the Gulf of Mexico, it spans
+                                        <strong>640 square miles</strong> across Harris, Fort Bend,
+                                        and Montgomery counties. The city is known by nicknames such
+                                        as <strong>“Space City”</strong> and
+                                        <strong>“Bayou City.”</strong>
+                                    </p>
+                                    <button
+                                        class="popover-close"
+                                        type="button"
+                                        popovertarget="houston-popover"
+                                        popovertargetaction="hide"
+                                        aria-label="Close Houston information"
+                                    >
+                                        <img src="./src/assets/close.svg" alt="" />
+                                    </button>
+                                </div>
                             </div>
-                            <button class="city-dropdown">
-                                <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="24"
-                                    height="24"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    class="chevron-up"
-                                    hidden
+                        </li>
+                        <li>
+                            <div class="top">
+                                <div class="left">
+                                    <div class="bullet-point"></div>
+                                    <h3>Phoenix, AZ</h3>
+                                </div>
+                                <button
+                                    class="more-information"
+                                    type="button"
+                                    aria-label="More information about Phoenix, AZ"
+                                    popovertarget="phoenix-popover"
                                 >
-                                    <path d="m18 15-6-6-6 6" />
-                                </svg>
-                                <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="24"
-                                    height="24"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    class="chevron-down"
-                                >
-                                    <path d="m6 9 6 6 6-6" />
-                                </svg>
-                            </button>
-                        </div>
-                        <p class="city-description" hidden>
-                            Houston offers opportunity, innovation, and a strong job market.
-                        </p>
-                    </li>
-                    <li>
-                        <div class="top">
-                            <div class="left">
-                                <div class="bullet-point"></div>
-                                <h3>Phoenix, AZ</h3>
+                                    <img
+                                        src="./src/assets/info.svg"
+                                        class="city-info-icon"
+                                        alt=""
+                                    />
+                                </button>
+                                <div id="phoenix-popover" popover>
+                                    <h2>Phoenix, AZ</h2>
+                                    <p>
+                                        Phoenix combines a rich historical legacy with modern urban
+                                        development, thriving as a major economic, cultural, and
+                                        recreational center in the American Southwest. Its name,
+                                        geography, and climate reflect both its desert origins and
+                                        its growth into a vibrant metropolitan area.
+                                    </p>
+                                    <button
+                                        class="popover-close"
+                                        type="button"
+                                        popovertarget="phoenix-popover"
+                                        popovertargetaction="hide"
+                                        aria-label="Close Phoenix information"
+                                    >
+                                        <img src="./src/assets/close.svg" alt="" />
+                                    </button>
+                                </div>
                             </div>
-                            <button class="city-dropdown">
-                                <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="24"
-                                    height="24"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    class="chevron-up"
-                                    hidden
+                        </li>
+                        <li>
+                            <div class="top">
+                                <div class="left">
+                                    <div class="bullet-point"></div>
+                                    <h3>Los Angeles, CA</h3>
+                                </div>
+                                <button
+                                    class="more-information"
+                                    type="button"
+                                    aria-label="More information about Los Angeles, CA"
+                                    popovertarget="los-angeles-popover"
                                 >
-                                    <path d="m18 15-6-6-6 6" />
-                                </svg>
-                                <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="24"
-                                    height="24"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    class="chevron-down"
-                                >
-                                    <path d="m6 9 6 6 6-6" />
-                                </svg>
-                            </button>
-                        </div>
-                        <p class="city-description" hidden>
-                            Phoenix is known for sunshine, growth, and modern desert living.
-                        </p>
-                    </li>
-                    <li>
-                        <div class="top">
-                            <div class="left">
-                                <div class="bullet-point"></div>
-                                <h3>Los Angeles, CA</h3>
+                                    <img
+                                        src="./src/assets/info.svg"
+                                        class="city-info-icon"
+                                        alt=""
+                                    />
+                                </button>
+                                <div id="los-angeles-popover" popover>
+                                    <img
+                                        src="./src/assets/los_angeles.png"
+                                        alt="The Hollywood Sign on a hillside in Los Angeles, framed by palm trees under a clear blue sky."
+                                    />
+
+                                    <button
+                                        class="popover-close"
+                                        type="button"
+                                        popovertarget="los-angeles-popover"
+                                        popovertargetaction="hide"
+                                        aria-label="Close Los Angeles information"
+                                    >
+                                        <img src="./src/assets/close.svg" alt="" />
+                                    </button>
+                                </div>
                             </div>
-                            <button class="city-dropdown">
-                                <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="24"
-                                    height="24"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    class="chevron-up"
-                                    hidden
+                        </li>
+                        <li>
+                            <div class="top">
+                                <div class="left">
+                                    <div class="bullet-point"></div>
+                                    <h3>Salt Lake City, UT</h3>
+                                </div>
+                                <button
+                                    class="more-information"
+                                    type="button"
+                                    aria-label="More information about Salt Lake City, UT"
+                                    popovertarget="salt-lake-city-popover"
                                 >
-                                    <path d="m18 15-6-6-6 6" />
-                                </svg>
-                                <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="24"
-                                    height="24"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    class="chevron-down"
-                                >
-                                    <path d="m6 9 6 6 6-6" />
-                                </svg>
-                            </button>
-                        </div>
-                        <p class="city-description" hidden>
-                            Los Angeles blends creativity, culture, and entertainment.
-                        </p>
-                    </li>
-                    <li>
-                        <div class="top">
-                            <div class="left">
-                                <div class="bullet-point"></div>
-                                <h3>Salt Lake City, UT</h3>
+                                    <img
+                                        src="./src/assets/info.svg"
+                                        class="city-info-icon"
+                                        alt=""
+                                    />
+                                </button>
+                                <div id="salt-lake-city-popover" popover>
+                                    <h2>Salt Lake City, UT</h2>
+                                    <p>
+                                        Salt Lake City, Utah’s capital, lies between the Great Salt
+                                        Lake and the Wasatch Mountains. It is known for its mountain
+                                        scenery, outdoor recreation, and historic Temple Square,
+                                        while its growing downtown brings together technology,
+                                        culture, and local businesses.
+                                    </p>
+                                    <button
+                                        class="popover-close"
+                                        type="button"
+                                        popovertarget="salt-lake-city-popover"
+                                        popovertargetaction="hide"
+                                        aria-label="Close Salt Lake City information"
+                                    >
+                                        <img src="./src/assets/close.svg" alt="" />
+                                    </button>
+                                </div>
                             </div>
-                            <button class="city-dropdown">
-                                <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="24"
-                                    height="24"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    class="chevron-up"
-                                    hidden
-                                >
-                                    <path d="m18 15-6-6-6 6" />
-                                </svg>
-                                <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="24"
-                                    height="24"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    class="chevron-down"
-                                >
-                                    <path d="m6 9 6 6 6-6" />
-                                </svg>
-                            </button>
-                        </div>
-                        <p class="city-description" hidden>
-                            Salt Lake City combines mountain views with a thriving tech scene.
-                        </p>
-                    </li>
-                </ul>
+                        </li>
+                    </ul>
+                    <img
+                        src="./src/assets/city_window.svg"
+                        xmlns="http://www.w3.org/2000/svg"
+                        xml:space="preserve"
+                        class="section-svg not-mobile"
+                    />
+                </div>
             </section>
         </main>
         <script src="./src/assets/box.js"></script>
-        <script src="script.js"></script>
     </body>
 </html>
