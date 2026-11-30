@@ -17,8 +17,3 @@ for (let i = 0; i < cityDropdowns.length; i++) {
 }
 console.log(upChevrons[0].hidden);
 console.log(downChevrons[0].hidden);
-const wrap = document.querySelector('.box-wrap');
-const ro = new ResizeObserver(([e]) => {
-    wrap.style.setProperty('--box-scale', e.contentRect.width / 220);
-});
-ro.observe(wrap);
